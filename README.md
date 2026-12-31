@@ -16,7 +16,7 @@ Then ask for a story, an article or a case study, or for a review of one: "use u
 
 ## Test
 
-Thirteen prompts that the published classifier had not been trained on, two writers, once with and once without the skill. Another model (Claude Sonnet 5.6) answered the questions of the paper about each story, and the classifier of the authors gave the margin. Above zero it takes the writer for a person.
+Thirteen prompts from the hundred that StoryScope set aside for finding its questions (the published classifier was not trained on them), two writers, once with and once without the skill. Another model (Claude Sonnet 5.6) answered the questions of the paper about each story, and the classifier of the authors gave the margin. Above zero it takes the writer for a person.
 
 | Writer | Without | With | Human side without | Human side with | Pairs that got better | p |
 | --- | --- | --- | --- | --- | --- | --- |
